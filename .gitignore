@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Environment variables
+.env
+
+# Large raw/processed data (optional: uncomment if files exceed GitHub limits)
+# data/raw/*.csv
+# data/raw/*.parquet
+# models/*.joblib
